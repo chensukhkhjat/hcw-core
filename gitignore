@@ -1,0 +1,16 @@
+# Private Config & Wallet Files
+hcw.conf
+wallet.dat
+*.dat
+.env
+
+# Compiled Binaries & Build Files
+hcwd
+hcw-cli
+*.o
+*.a
+build/
+
+# System Files
+.DS_Store
+Thumbs.db
