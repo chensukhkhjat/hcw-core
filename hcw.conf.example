@@ -1,0 +1,8 @@
+# Honest Chain World (HCW) Sample Configuration
+rpcuser=hcw_node_user
+rpcpassword=REPLACE_WITH_STRONG_RANDOM_PASSWORD
+rpcport=9332
+port=9333
+rpcallowip=127.0.0.1
+server=1
+daemon=1
