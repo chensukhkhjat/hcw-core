@@ -239,7 +239,8 @@ Requires=hcwd.service
 [Service]
 Type=simple
 User=${CURRENT_USER}
- ExecStart=/bin/bash -c 'while true; do /usr/local/bin/hcw-cli generatetoaddress 1 "'"$MINER_ADDR"'" >/dev/null 2>&1; sleep 600; done'
+  ExecStart=/bin/bash -c 'while true; do /usr/local/bin/hcw-cli generatetoaddress 1 "'"$MINER_ADDR"'" >/dev/null 2>&1; sleep 600; done'
+
 Restart=always
 RestartSec=10
 [Install]
