@@ -1,0 +1,16 @@
+[Unit]
+Description=Honest Chain World (HCW) Core Daemon
+After=network.target
+
+[Service]
+User=root
+Group=root
+Type=forking
+ExecStart=/usr/local/bin/hcwd -daemon -conf=/root/.hcw/hcw.conf -datadir=/root/.hcw
+ExecStop=/usr/local/bin/hcw-cli -conf=/root/.hcw/hcw.conf -datadir=/root/.hcw stop
+Restart=always
+RestartSec=5
+TimeoutStopSec=60
+
+[Install]
+WantedBy=multi-user.target
