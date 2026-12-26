@@ -6,3 +6,4 @@ port=9333
 rpcallowip=127.0.0.1
 server=1
 daemon=1
+txindex=1 
